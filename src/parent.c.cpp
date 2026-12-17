@@ -51,7 +51,6 @@ int main(void) {
     si.hStdError = GetStdHandle(STD_ERROR_HANDLE); 
 
     BOOL success = CreateProcessA("child.c.exe", NULL, NULL, NULL, TRUE, 0, NULL, NULL, &si, &pi);
-
     if (!success) {
         PrintError("Cant start ");
         CloseHandle(InputFile);
